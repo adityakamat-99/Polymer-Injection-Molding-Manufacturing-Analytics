@@ -1,0 +1,9 @@
+mold_id,part_name,industry_segment,default_polymer_id,cavity_count,part_weight_g,runner_weight_g,ideal_cycle_time_sec,standard_changeover_min
+MOLD-01,Auto Bumper Bracket,Automotive,POLY-04,4,42.0,8.0,32.0,45
+MOLD-02,Headlamp Lens Cover,Automotive,POLY-05,2,65.0,10.0,38.0,50
+MOLD-03,Dashboard Vent Louver,Automotive,POLY-03,8,18.0,11.0,26.0,40
+MOLD-04,Auto Sensor Housing,Automotive,POLY-03,8,22.0,10.0,28.0,42
+MOLD-05,Medical Syringe Barrel,Medical,POLY-01,16,8.5,5.5,16.0,35
+MOLD-06,Industrial Jerrycan Cap,Consumer,POLY-02,16,11.0,7.0,18.0,32
+MOLD-07,Power Tool Casing,Consumer,POLY-04,4,58.0,11.0,36.0,48
+MOLD-08,Appliance Top Lid,Consumer,POLY-01,4,72.0,13.0,30.0,40

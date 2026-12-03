@@ -1,0 +1,9 @@
+downtime_code_id,downtime_reason,downtime_type
+DT-01,Mold Changeover,Planned
+DT-02,Resin/Color Purge,Planned
+DT-03,Planned PM,Planned
+DT-04,Hydraulic Leak,Unplanned
+DT-05,Heater Band Failure,Unplanned
+DT-06,Ejector Pin Jam,Unplanned
+DT-07,Dryer Fault,Unplanned
+DT-08,Material Starvation,Unplanned

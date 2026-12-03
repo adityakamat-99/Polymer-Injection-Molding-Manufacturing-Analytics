@@ -1,0 +1,12 @@
+Table,Issue Detected,Rows Fixed,Resolution Strategy
+fact_production_runs,Mixed casing / whitespace in FKs,45,Stripped whitespace & uppercased keys
+fact_defect_logs,Mixed casing / whitespace in FKs,235,Stripped whitespace & uppercased keys
+fact_production_runs,Duplicate run_id rows,56,Dropped duplicates (kept first)
+fact_downtime_events,Duplicate downtime_id rows,14,Dropped duplicates (kept first)
+fact_production_runs,actual_runtime_min > planned_min,17,Reconstructed: planned - planned_dt - unplanned_dt
+fact_production_runs,Negative or zero cycle time,0,Recalculated from (actual_runtime_min * 60) / total_shots
+fact_production_runs,Thermocouple spikes (>450°C),17,Flagged as NaN -> imputed by polymer_id median
+fact_production_runs,rejected_units > total or log mismatch,16,Reconciled from fact_defect_logs & recomputed good_units
+fact_production_runs,Null barrel_temp_c (incl. spikes),54,Imputed using polymer_id group median
+fact_production_runs,Null resin_moisture_pct,37,"Imputed using (polymer_id, season) group median"
+fact_production_runs,Null energy_kwh,38,Imputed via machine median SEC (kWh/kg) * resin_consumed_kg

@@ -1,0 +1,7 @@
+machine_id,machine_name,press_type,clamping_force_tons,install_year,rated_power_kw,hourly_overhead_rate_inr,pm_interval_days
+IMM-01,Ferromatik-300H,Hydraulic,300,2015,52.0,680.0,21
+IMM-02,Engel-250Hyb,Hybrid,250,2019,40.0,580.0,21
+IMM-03,Haitian-350H,Hydraulic,350,2014,58.0,740.0,14
+IMM-04,Toshiba-220Hyb,Hybrid,220,2020,36.0,540.0,28
+IMM-05,Fanuc-180E,All-Electric,180,2022,26.0,460.0,30
+IMM-06,Sumitomo-280E,All-Electric,280,2023,34.0,520.0,30

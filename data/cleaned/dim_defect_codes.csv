@@ -1,0 +1,8 @@
+defect_code_id,defect_name,defect_category,regrindable_flag
+DEF-01,Short Shot,Pressure,1
+DEF-02,Flash,Tooling,1
+DEF-03,Warping,Thermal,1
+DEF-04,Sink Marks,Thermal,1
+DEF-05,Splay / Silver Streaks,Material,0
+DEF-06,Burn Marks,Thermal,0
+DEF-07,Jetting,Pressure,1

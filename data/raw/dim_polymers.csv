@@ -1,0 +1,6 @@
+polymer_id,polymer_code,polymer_name,is_hygroscopic,max_moisture_pct,melt_temp_min_c,melt_temp_max_c,resin_cost_per_kg_inr,regrind_salvage_pct
+POLY-01,PP,Polypropylene Homopolymer,0,0.1,200,240,112.0,0.65
+POLY-02,HDPE,High-Density Polyethylene,0,0.1,195,235,118.0,0.65
+POLY-03,ABS,Acrylonitrile Butadiene Styrene,1,0.1,220,255,175.0,0.45
+POLY-04,PA66-GF30,"Nylon 6,6 30% Glass-Filled",1,0.2,275,300,335.0,0.2
+POLY-05,PC,Polycarbonate Optical Grade,1,0.02,280,310,270.0,0.1
