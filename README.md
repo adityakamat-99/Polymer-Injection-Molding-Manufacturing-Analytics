@@ -68,4 +68,4 @@ Page 3 — Maintenance Reliability, Downtime & Unit Cost Optimization: MTBF/MTTR
 
 ## 📄 Executive Deliverable
 Read the full 1-page business case and 90-day implementation roadmap:
-![Executive Recommendation Report (PDF)](https://github.com/adityakamat-99/Polymer-Injection-Molding-Manufacturing-Analytics/blob/main/Summary/Executive%20Business%20Recommedation%20Report.pdf)
+![Executive Recommendation Summary (PDF)](https://github.com/adityakamat-99/Polymer-Injection-Molding-Manufacturing-Analytics/blob/main/Summary/Executive%20Business%20Recommedation%20Summary.pdf)
